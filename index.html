@@ -1,0 +1,123 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио педагога — Исагалиева Зульфия Асхатқызы</title>
+  <meta name="description" content="Портфолио педагога: достижения, медиа, документы, контакты.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <img id="college-logo" src="assets/logo.svg" alt="College Logo">
+        <div>
+          <strong id="teacher-name">Имя Педагога</strong><br>
+          <span class="small" id="profile-title">Преподаватель ИТ / Методист</span>
+        </div>
+      </div>
+      <nav class="nav small">
+        <a href="#about" data-i18n="nav_about">О педагоге</a>
+        <a href="#achievements" data-i18n="nav_achievements">Достижения</a>
+        <a href="#media" data-i18n="nav_media">Медиа & Проекты</a>
+        <a href="#documents" data-i18n="nav_docs">Документы</a>
+        <a href="#contacts" data-i18n="nav_contacts">Контакты</a>
+        <div class="lang-toggle">
+          <button data-lang="ru" class="active">RU</button>
+          <button data-lang="kz">KZ</button>
+        </div>
+      </nav>
+      <a href="#documents" class="btn small" data-i18n="btn_docs">Документы</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="grid grid-2">
+      <div class="card">
+        <img id="profile-photo" class="photo" src="assets/teacher.svg" alt="Фото педагога">
+        <h2 id="teacher-name-2" style="margin:10px 0 0 0"></h2>
+        <div class="small" id="profile-location">Казахстан, Маңғыстау</div>
+        <div class="hero-kv">
+          <span class="badge">ИТ-педагог</span>
+          <span class="badge">Методист</span>
+          <span class="badge">WorldSkills</span>
+          <span class="badge">EdTech</span>
+          <span class="badge">AI</span>
+        </div>
+        <div style="margin-top:10px">
+          ✉️ <a id="email" href="mailto:">email</a> &nbsp;&nbsp; ☎️ <a id="phone" href="tel:">phone</a>
+        </div>
+      </div>
+
+      <div class="card section" id="about">
+        <h2 data-i18n="about_title">О педагоге</h2>
+        <p class="muted" data-i18n="about_desc">Краткое резюме и специализация</p>
+        <p id="about-text">Текст о педагоге...</p>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <h2 data-i18n="achievements_title">Достижения</h2>
+      <p class="muted" data-i18n="achievements_desc">Таймлайн ключевых результатов и наград</p>
+      <div class="timeline" id="achievements-list"></div>
+    </section>
+
+    <section class="section" id="media">
+      <h2 data-i18n="media_title">Медиа и проекты</h2>
+      <p class="muted" data-i18n="media_desc">Категории, поиск и карточки работ</p>
+      <div class="toolbar">
+        <div id="categories"></div>
+        <input id="search" class="search" placeholder="Поиск по проектам и медиа..." data-i18n-placeholder="search_placeholder">
+      </div>
+      <div class="cards" id="assets"></div>
+    </section>
+
+    <section class="section" id="documents">
+      <h2 data-i18n="docs_title">Документы</h2>
+      <p class="muted" data-i18n="docs_desc">Методички, силлабусы, сертификаты</p>
+      <div class="grid" id="docs-list"></div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2 data-i18n="contacts_title">Контакты</h2>
+      <p class="muted" data-i18n="contacts_desc">Как связаться и соцсети</p>
+      <div class="grid">
+        <div class="card">
+          <strong>Обратная связь</strong>
+          <p class="small">Свяжитесь по e‑mail или телефону, либо оставьте сообщение в мессенджере.</p>
+          <ul class="small">
+            <li>✉️ <a id="email2" href="mailto:zulfiya@example.com">zulfiya@example.com</a></li>
+            <li>☎️ <a id="phone2" href="tel:+77000000000">+7 700 000 00 00</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Соцсети / Площадки</strong>
+          <ul class="small">
+            <li>LinkedIn — <a href="#">профиль</a></li>
+            <li>GitHub — <a href="#">репозитории</a></li>
+            <li>YouTube — <a href="#">канал</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container small">
+      © <span id="year"></span> Исагалиева Зульфия Асхатқызы · Портфолио педагога. Сделано как статический сайт.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // дублируем имя для карточки слева
+    document.getElementById('teacher-name-2').textContent = 'Исагалиева Зульфия Асхатқызы';
+    // синхронизируем контакты
+    document.getElementById('email2').textContent = 'zulfiya@example.com';
+    document.getElementById('phone2').textContent = '+7 700 000 00 00';
+  </script>
+</body>
+</html>
